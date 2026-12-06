@@ -1,0 +1,26 @@
+:root {
+  --camu-blue: #1b4f8f;
+  --camu-blue-dark: #123a6b;
+  --camu-soft: #e8f0fa;
+  --camu-now: #fff4cc;
+}
+body { background: #f3f6fa; }
+.camu-nav { background: var(--camu-blue-dark); }
+.camu-nav .navbar-brand { color: #fff; letter-spacing: .08em; font-weight: 700; }
+
+.camu-days .nav-link { color: var(--camu-blue); background: #fff; border: 1px solid #cdd9e8; margin: 0 .35rem .35rem 0; }
+.camu-days .nav-link.active { background: var(--camu-blue); border-color: var(--camu-blue); color: #fff; }
+.camu-days .nav-link.today::after { content: " •"; }
+
+.camu-table th { font-weight: 600; color: #34495e; }
+.camu-table td.period { font-weight: 600; color: var(--camu-blue); }
+.camu-table tr.break-row td { background: #f1f1f1; color: #6c757d; text-align: center; font-style: italic; }
+.camu-table tr.now-row td { background: var(--camu-now); }
+.camu-table tr.now-row td.period { box-shadow: inset 4px 0 0 #e0a800; }
+
+.holiday { padding: 3rem 1rem; text-align: center; color: #6c757d; }
+.holiday strong { display: block; font-size: 1.25rem; color: var(--camu-blue); margin-bottom: .25rem; }
+
+@media (max-width: 576px) {
+  .camu-table { font-size: .875rem; }
+}
